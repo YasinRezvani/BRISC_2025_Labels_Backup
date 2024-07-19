@@ -286,31 +286,11 @@
       "group_id": null,
       "shape_type": "linestrip",
       "flags": {}
-    },
-    {
-      "label": "Tumor",
-      "text": "",
-      "points": [
-        [
-          247.12643678160921,
-          163.05418719211823
-        ],
-        [
-          245.64860426929394,
-          163.8752052545156
-        ],
-        [
-          247.61904761904762,
-          163.2183908045977
-        ]
-      ],
-      "group_id": null,
-      "shape_type": "linestrip",
-      "flags": {}
     }
   ],
   "imagePath": "002652.jpg",
   "imageData": null,
   "imageHeight": 512,
-  "imageWidth": 512
+  "imageWidth": 512,
+  "text": ""
 }

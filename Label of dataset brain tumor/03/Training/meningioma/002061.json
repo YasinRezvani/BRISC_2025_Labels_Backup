@@ -1,0 +1,28 @@
+{
+  "version": "0.3.3",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "Tumor",
+      "text": "",
+      "points": [
+        [
+          286.7843358437566,
+          169.13506519359012
+        ],
+        [
+          290.010152284264,
+          191.53299492385787
+        ]
+      ],
+      "group_id": null,
+      "shape_type": "circle",
+      "flags": {}
+    }
+  ],
+  "imagePath": "002061.jpg",
+  "imageData": null,
+  "imageHeight": 512,
+  "imageWidth": 512,
+  "text": ""
+}
