@@ -13,8 +13,7 @@ This repository specifically preserves the label files associated with the origi
 The BRISC dataset has since been extended through the BRISC 2027 release, which includes additional data cleaning, verification, standardization, and quantitative descriptor resources.
 
 - **BRISC 2027 (Latest Release):** [Kaggle Dataset](https://www.kaggle.com/datasets/briscdataset/brisc2027) | [DOI: 10.34740/kaggle/ds/13586103](https://doi.org/10.34740/kaggle/ds/13586103)
-- **BRISC 2025 (Original Release):** [Kaggle Dataset](https://doi.org/10.34740/kaggle/ds/7632487)
-- **Original Data Archive:** [Figshare](https://doi.org/10.6084/m9.figshare.30533120.v1)
+- **BRISC 2025 (Original Release):** [Kaggle Dataset](https://doi.org/10.34740/kaggle/ds/7632487) | [DOI: 10.34740/kaggle/ds/7632487](https://doi.org/10.34740/kaggle/ds/7632487) 
 - **Scientific Publication:** [BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification](https://doi.org/10.1038/s41597-026-06753-y)
 
 The BRISC 2025 Kaggle and Figshare records remain available as references and alternative download sources for the original images and annotations. Updated image files and additional resources are available in the BRISC 2027 release.
