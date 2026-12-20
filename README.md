@@ -22,7 +22,7 @@ The BRISC dataset has since been extended through the BRISC 2027 release, which 
 
 - **BRISC 2027 (Latest Release):** [Kaggle Dataset](https://www.kaggle.com/datasets/briscdataset/brisc2027) | [DOI: 10.34740/kaggle/ds/13586103](https://doi.org/10.34740/kaggle/ds/13586103)
 - **BRISC 2025 (Original Release):** [Kaggle Dataset](https://doi.org/10.34740/kaggle/ds/7632487) | [DOI: 10.34740/kaggle/ds/7632487](https://doi.org/10.34740/kaggle/ds/7632487) 
-- **Scientific Publication:** [BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification](https://doi.org/10.1038/s41597-026-06753-y)
+- **Scientific Publication:** [BRISC: Annotated Dataset for Brain Tumor Segmentation and Classification](https://doi.org/10.1038/s41597-026-06753-y) | [DOI: 10.1038/s41597-026-06753-y](https://doi.org/10.1038/s41597-026-06753-y) 
 
 ## Usage and Citation
 
