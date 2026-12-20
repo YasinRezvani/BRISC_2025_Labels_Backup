@@ -1,7 +1,7 @@
 # BRISC 2025 – Labels Backup
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/e30e2ff9-f9b9-445b-9c6b-fae0957d6e3b" width="650" alt="BRISC 2025 - Labels Backup">
+  <img src="https://github.com/user-attachments/assets/5c91db6e-dfa6-49db-b61b-7e0d20a8c1f3" width="650" alt="BRISC 2025 - Labels Backup">
 </p>
 
 This repository provides backup copies of the annotation and label files associated with the **BRISC 2025** dataset. It is maintained as an additional source for accessing and preserving the original dataset labels.
